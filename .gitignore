@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.pigeon/
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Vector database & runtime recruiter storage
+chroma_db/
+data/vector_db/
+data/recruitment.db
+data/uploads/candidates/
+data/uploads/jd_pool/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Java / Maven / DevOps
+target/
+.sonar/
+.scannerwork/
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar

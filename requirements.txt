@@ -1,0 +1,48 @@
+# ==============================
+# Backend
+# ==============================
+
+fastapi==0.116.1
+uvicorn==0.35.0
+python-multipart==0.0.20
+
+# ==============================
+# Configuration & Validation
+# ==============================
+
+python-dotenv==1.1.1
+pydantic==2.11.7
+pydantic-settings==2.10.1
+
+# ==============================
+# Frontend / HTTP
+# ==============================
+
+streamlit==1.49.0
+requests==2.32.5
+
+# ==============================
+# Document Processing
+# ==============================
+
+pymupdf==1.26.4
+python-docx==1.2.0
+
+# ==============================
+# Embeddings / ML
+# ==============================
+
+sentence-transformers==3.4.1
+
+# ==============================
+# LLM / Agent Workflow
+# ==============================
+
+openai
+langgraph
+
+# ==============================
+# PyTorch
+# ==============================
+# Install CPU version separately:
+# pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu

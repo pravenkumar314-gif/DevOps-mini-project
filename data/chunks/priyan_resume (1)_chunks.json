@@ -1,0 +1,50 @@
+[
+    {
+        "chunk_id": 1,
+        "chunk_index": 0,
+        "document_name": "priyan_resume (1).pdf",
+        "text": "PRIYAN S AI & Data Science Undergraduate | MIT – Anna University, Chennai priyanedu@gmail.com | +91-6385787268 | Tamil Nadu, India| SUMMARY Artificial Intelligence and Data Science undergraduate with a strong foundation in Python, statistics, and applied data analysis, backend by hands-on project experience spanning computer vision, cloud deployment, and IoT analytics. Brings a rare blend of software and industrial-engineering exposure, having worked on production supervision and quality analysi"
+    },
+    {
+        "chunk_id": 2,
+        "chunk_index": 1,
+        "document_name": "priyan_resume (1).pdf",
+        "text": "are and industrial-engineering exposure, having worked on production supervision and quality analysis in manufacturing settings before transitioning fully into AI/ML. Comfortable across the data lifecycle — cleaning, EDA, visualization, and model-informed decision making — with a track record of shipping working prototypes rather than just coursework. EDUCATION Madras Institute of Technology, Anna University — Chennai, India ​ 2024 – 2028 B.Tech, Artificial Intelligence & Data Science (Pursuing)"
+    },
+    {
+        "chunk_id": 3,
+        "chunk_index": 2,
+        "document_name": "priyan_resume (1).pdf",
+        "text": " University — Chennai, India ​ 2024 – 2028 B.Tech, Artificial Intelligence & Data Science (Pursuing) Seshasayee Institute of Technology — Trichy, Tamil Nadu 2021-2025 Diploma in Paper Technology -94% Viswa Santhi Vidyalaya Matriculation School — Kotagiri, Tamil Nadu SSLC TECHNICAL SKILLS •​ Programming: Python , C++ •​ Data Analysis: Data Cleaning, Exploratory Data Analysis , Statistics •​ Databases: SQL, MongoDB •​ Tools & Platforms: VS Code, Excel, Git •​ Operating Systems: Windows, Linux (Ubu"
+    },
+    {
+        "chunk_id": 4,
+        "chunk_index": 3,
+        "document_name": "priyan_resume (1).pdf",
+        "text": "es: SQL, MongoDB •​ Tools & Platforms: VS Code, Excel, Git •​ Operating Systems: Windows, Linux (Ubuntu) PROJECTS Reface3D – Single-View 3D Reconstruction Pipeline ​ ​ ​ ​ PyTorch, DECA, FLAME, WebGL, Streamlit •​ Built a 3D face-reconstruction pipeline that generates interactive 3D meshes from a single 2D image. •​ Used ResNet50 with FLAME morphable models to decode latent identity and expression parameters. Predict Pulse-Predictive Maintenance ​ ​ ​ ​ ​ ​ Python, Flask, Kubernetes, AWS (EC2) •"
+    },
+    {
+        "chunk_id": 5,
+        "chunk_index": 4,
+        "document_name": "priyan_resume (1).pdf",
+        "text": " parameters. Predict Pulse-Predictive Maintenance ​ ​ ​ ​ ​ ​ Python, Flask, Kubernetes, AWS (EC2) •​ Architected a cloud-based predictive maintenance system using CNNs to analyze sensor telemetry (Temperature, RPM). •​ Deployed on Kubernetes with auto-scaling for high availability, supporting condition-based maintenance workflows. INTERNSHIP / INDUSTRIAL EXPERIENCE Supervisor(Temporary) — Seshasayee Paper and Boards Ltd., Erode (6 months) •​ Supervised production operations and industrial workf"
+    },
+    {
+        "chunk_id": 6,
+        "chunk_index": 5,
+        "document_name": "priyan_resume (1).pdf",
+        "text": "yee Paper and Boards Ltd., Erode (6 months) •​ Supervised production operations and industrial workflows on the shop floor. •​ Built problem-solving, teamwork, and analytical skills in a fast-paced manufacturing environment. Industrial Internships •​ Tamil Nadu Newsprint and Papers Limited (TNPL), Karur — 6 months •​ Seshasayee Paper and Boards Ltd., Erode — 6 months •​ Gained hands-on exposure to process control, quality analysis, and industrial operations. CERTIFICATIONS •​ Data Analysis with "
+    },
+    {
+        "chunk_id": 7,
+        "chunk_index": 6,
+        "document_name": "priyan_resume (1).pdf",
+        "text": " process control, quality analysis, and industrial operations. CERTIFICATIONS •​ Data Analysis with Python — IBM, via Coursera (Python for data analysis, manipulation, visualization, and EDA) •​ AI Foundations — OpenAI Academy STRENGTHS •​ Adaptability to new environments •​ Analytical and logical thinking •​ Strong problem-solving ability •​ Continuous learning and upskilling mindset ACHIEVEMENTS •​ Runner-Up, National Level Technical Symposium — \"AI in Manufacturing\", Er. Perumal Manimekalai C"
+    },
+    {
+        "chunk_id": 8,
+        "chunk_index": 7,
+        "document_name": "priyan_resume (1).pdf",
+        "text": " •​ Runner-Up, National Level Technical Symposium — \"AI in Manufacturing\", Er. Perumal Manimekalai College of Engineering"
+    }
+]

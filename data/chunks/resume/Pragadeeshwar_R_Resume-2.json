@@ -1,0 +1,50 @@
+[
+    {
+        "chunk_id": 1,
+        "chunk_index": 0,
+        "document_name": "Pragadeeshwar_R_Resume-2.pdf",
+        "text": "CONTACT Email pragadeesh230306@gmail.com Mobile +91 6382333869 LinkedIn pragadeeshwar-raju-b67497326 GitHub Pragadeesh230306 SKILLS Languages Python, C++, C Frameworks HTML, CSS, Node.js Tools / Platforms MySQL, PostgreSQL SOFT SKILLS ▪Problem-Solving Aptitude ▪Design & Analysis of Algorithms ▪Communication ▪Management ACHIEVEMENTS 97.5 Percentile — JEE Main 2024 AIR 2414 — KVPY (SA Stream), 2021–22 AIR 24790 — JEE Advanced (110 marks) NTSE — Stage 1 Qualifier PRAGADEESHWAR R Undergraduate — Art"
+    },
+    {
+        "chunk_id": 2,
+        "chunk_index": 1,
+        "document_name": "Pragadeeshwar_R_Resume-2.pdf",
+        "text": "22 AIR 24790 — JEE Advanced (110 marks) NTSE — Stage 1 Qualifier PRAGADEESHWAR R Undergraduate — Artificial Intelligence & Data Science EDUCATION Madras Institute of Technology, Anna University Chrompet, Chennai B.Tech — Artificial Intelligence and Data Science; CGPA: 8.24 2024 – 2028 Favorite Courses: Data Structures & Algorithms, Database Management Systems, Machine Learning, Artificial Intelligence Vivekananda Hr. Sec. School Paundamangalam, Namakkal Higher Secondary (HSC); Percentage: 90.83%"
+    },
+    {
+        "chunk_id": 3,
+        "chunk_index": 2,
+        "document_name": "Pragadeeshwar_R_Resume-2.pdf",
+        "text": "ence Vivekananda Hr. Sec. School Paundamangalam, Namakkal Higher Secondary (HSC); Percentage: 90.83% (545/600) 2021 – 2023 Favorite Courses: Mathematics, Physics, Chemistry Government Higher Secondary School, Jedarpalayam Jedarpalayam, Namakkal Secondary (SSLC); Result: 100% (COVID-batch, all-pass) 2020 – 2021 Favorite Courses: Mathematics, Science PROJECTS Railway Reservation System Database Management Systems ▪Designed and implemented a relational database schema to manage train routes, seat i"
+    },
+    {
+        "chunk_id": 4,
+        "chunk_index": 3,
+        "document_name": "Pragadeeshwar_R_Resume-2.pdf",
+        "text": "gement Systems ▪Designed and implemented a relational database schema to manage train routes, seat inventory, passenger records, and bookings with referential integrity across multiple linked tables. ▪Built core reservation logic — seat availability checks, booking/cancellation transactions, and fare calculation — using normalized SQL queries and stored procedures for consistency. ▪Implemented waitlist handling and PNR-style status tracking so bookings update reliably as seats are confirmed or c"
+    },
+    {
+        "chunk_id": 5,
+        "chunk_index": 4,
+        "document_name": "Pragadeeshwar_R_Resume-2.pdf",
+        "text": "tlist handling and PNR-style status tracking so bookings update reliably as seats are confirmed or cancelled. ▪Focused on schema design (3NF normalization), indexing for faster lookups, and transaction safety to prevent double-booking of seats. Mood Detection and Music Recommender Computer Vision ▪Built a real-time facial emotion recognition pipeline using a CNN-based classifier to detect moods (happy, sad, angry, neutral, etc.) from live webcam input. ▪Used OpenCV for face detection and preproc"
+    },
+    {
+        "chunk_id": 6,
+        "chunk_index": 5,
+        "document_name": "Pragadeeshwar_R_Resume-2.pdf",
+        "text": "appy, sad, angry, neutral, etc.) from live webcam input. ▪Used OpenCV for face detection and preprocessing (grayscale conversion, resizing, normalization) before feeding frames into the emotion classification model. ▪Mapped predicted emotions to curated music playlists, dynamically recommending songs that match or uplift the detected mood. ▪Tuned the model to handle varying lighting conditions and face angles, improving robustness of predictions in real-world webcam settings. Distributed Mobile "
+    },
+    {
+        "chunk_id": 7,
+        "chunk_index": 6,
+        "document_name": "Pragadeeshwar_R_Resume-2.pdf",
+        "text": " face angles, improving robustness of predictions in real-world webcam settings. Distributed Mobile Banking Application Distributed Systems & Cloud Computing ▪Architected a mobile banking backend using distributed system principles to ensure availability and consistency of account and transaction data across services. ▪Implemented core banking operations — account creation, fund transfers, balance inquiry, and transaction history — as independently deployable services. ▪Applied cloud-computing c"
+    },
+    {
+        "chunk_id": 8,
+        "chunk_index": 7,
+        "document_name": "Pragadeeshwar_R_Resume-2.pdf",
+        "text": " inquiry, and transaction history — as independently deployable services. ▪Applied cloud-computing concepts (containerized deployment, load distribution) to make the system scalable and resilient to individual service failures. ▪Incorporated authentication and transaction integrity checks to safeguard against race conditions during concurrent fund transfers."
+    }
+]
