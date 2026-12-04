@@ -6,8 +6,8 @@
 ## Team Members
 | # | Name | Roll Number | Notes |
 |---|------|-------------|-------|
-| 1 | Pragadeeshwar R | `2024510037` | Submitting Member |
-| 2 | Pravenkumar BR | `2024510309` | Team Member |
+| 1 | Pravenkumar BR | `2024510309` | Submitting Member |
+| 2 | Pragadeeshwar R | `2024510037` | Team Member |
 | 3 | Priyan S | `2024510308` | Team Member |
 | 4 | Rithika GV | `2024510040` | Team Member |
 | 5 | Naveena MS | `2024510303` | Team Member |
