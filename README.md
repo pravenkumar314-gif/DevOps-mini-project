@@ -1,7 +1,7 @@
 # 3PigeonAI — AI-Powered Resume Screening, Job Matching & Agentic RAG Platform
 
 **Team 1** · Madras Institute of Technology, Anna University, Chennai  
-**Repository:** https://github.com/Pragadeesh230306/DEVOPS
+
 
 ## Team Members
 | # | Name | Roll Number | Notes |
